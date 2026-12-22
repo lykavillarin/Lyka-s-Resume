@@ -10,7 +10,7 @@ const DATA=[
 /* ================================= */
 const $=id=>document.getElementById(id),g=$('c').getContext('2d'),W=960,H=540,GY=700,UF=GY+560,F1=GY+270,WORLD=9900;
 const PK='#ff8a2a',CY='#7fd1ff',VI='#4f9a3b',EM='"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif';
-const spr=new Image();spr.src='assets/lyka-sheet.png';
+const spr=new Image();spr.src='lyka-sheet.png';
 const POS={about:[[560,GY],[860,GY],[1160,GY],[1440,GY],[1660,GY]],edu:[[2420,UF],[2760,UF],[3100,UF],[3440,UF]],skills:[[4180,540],[4510,300],[4840,60],[5170,330],[5500,-90],[5830,-300]],exp:[[6385,F1],[6385,UF]],proj:[0,1,2,3,4,5,6,7].map(i=>[7290+i*195,GY]),contact:[[9250,GY],[9430,GY],[9610,GY]],sem:[[6215,GY-240],[6215,GY-480],[6215,GY-720],[6215,GY-960]]};
 const PORT={about:[1700,GY],edu:[3480,UF],skills:[6050,GY],exp:[6960,UF],proj:[8600,GY],contact:[9720,GY]};
 const LD=[3640,6330,7060],UL=[{x:6110,t:GY-960,b:GY}],PADS=[3930,5930],PF=[[0,1900,GY],[2000,WORLD,GY],[1880,3720,UF],[6300,7110,UF],[6340,6800,F1],[6090,6290,GY-240,1],[6090,6290,GY-480,1],[6090,6290,GY-720,1],[6090,6290,GY-960,1]];
