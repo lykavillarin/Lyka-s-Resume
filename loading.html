@@ -6,7 +6,7 @@
 <body><div id="stage"><canvas id="c" width="1920" height="1080"></canvas><button class="mute" id="mute">♪ ON</button></div>
 <script>if(!sessionStorage.getItem('ok'))location.replace('index.html')</script><script src="common.js"></script><script src="sound.js"></script>
 <script>
-const g=document.getElementById('c').getContext('2d'),spr=new Image();spr.src='assets/lyka-sheet.png';let t=0,ld=0;
+const g=document.getElementById('c').getContext('2d'),spr=new Image();spr.src='lyka-sheet.png';let t=0,ld=0;
 const MSG=['Syncing neural link...','Rendering neon rooftops...','Digging the underground...','Fueling the helicopter...','Building the tower...','Opening the tunnel...'];
 const T=(s,x,y,f,c)=>{g.font=f;g.fillStyle=c;g.textAlign='center';g.fillText(s,x,y)};
 (function f(){t++;g.setTransform(2,0,0,2,0,0);ld=Math.min(100,ld+.45+(t%7)*.04);CityBG.draw(g,t*.8,0,t,450,1);g.fillStyle='#3a2516';g.fillRect(0,450,960,90);g.fillStyle='#5fb04a';g.fillRect(0,450,960,8);
