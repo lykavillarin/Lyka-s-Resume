@@ -1,0 +1,25 @@
+:root{--pk:#ff8a2a;--cy:#7fd1ff;--vi:#4f9a3b}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:#1e120a;color:#efe6ff;font-family:Rajdhani,'Segoe UI',sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+#stage{position:relative;aspect-ratio:16/9;width:min(100vw,calc(100vh*16/9));max-height:100vh;margin:0 auto;top:50%;transform:translateY(-50%);overflow:hidden}
+canvas{width:100%;height:100%;display:block}
+.b{display:inline-block;text-decoration:none;font:700 clamp(13px,2.3vw,24px) Orbitron,sans-serif;color:#fff;background:rgba(6,34,43,.85);border:2px solid var(--pk);border-radius:999px;padding:.55em 1.5em;box-shadow:0 0 16px var(--pk);cursor:pointer}
+.b:hover,.b:focus-visible{background:var(--vi);outline:none}
+.ttl{position:absolute;left:0;right:0;top:9%;text-align:center;pointer-events:none}
+.ttl small{display:block;font:700 clamp(11px,2vw,20px) Orbitron,sans-serif;letter-spacing:.4em;color:var(--cy)}
+.ttl h1{margin:.1em 0;font:800 clamp(30px,8vw,84px) Orbitron,sans-serif;font-style:italic;color:#fff;text-shadow:0 0 18px var(--vi),0 0 42px var(--pk)}
+.ttl p{margin:0;font:700 clamp(12px,2vw,20px) Orbitron,sans-serif;letter-spacing:.3em;color:var(--pk)}
+.menu{position:absolute;left:0;right:0;bottom:8%;display:flex;gap:2%;justify-content:center}
+.modal{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(2,14,18,.85);z-index:5}
+.modal.on{display:flex}
+.mc{width:min(90%,720px);max-height:92%;overflow:auto;background:#2a1a10;border:2px solid var(--cy);border-radius:14px;padding:clamp(12px,2.6vw,26px);box-shadow:0 0 28px var(--cy)}
+.mc h2{margin:0 0 10px;font:800 clamp(18px,3.4vw,30px) Orbitron,sans-serif}
+.mc p{margin:0 0 8px;font-size:clamp(14px,2vw,19px);line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+.card{border:2px solid var(--c);border-radius:10px;padding:10px;background:rgba(255,255,255,.04);box-shadow:0 0 12px var(--c)}
+.card b{font-size:clamp(26px,4vw,38px)}.card h3{margin:2px 0;font-size:clamp(14px,2vw,19px);color:var(--c)}.card p{margin:0;font-size:clamp(12px,1.7vw,16px);color:#d8c9f5}
+#touch{position:absolute;left:2%;right:2%;bottom:3%;display:none;justify-content:space-between;z-index:3}
+#touch button{width:clamp(44px,10vw,70px);height:clamp(44px,10vw,70px);border-radius:14px;border:2px solid var(--vi);background:rgba(6,34,43,.7);color:#fff;font:700 18px Orbitron,sans-serif;touch-action:none;margin:0 3px}
+@media (pointer:coarse){#touch{display:flex}}
+
+.mute{position:absolute;top:9%;right:2%;z-index:6;font:700 clamp(11px,1.6vw,15px) Orbitron,sans-serif;color:#fff;background:rgba(6,34,43,.85);border:2px solid var(--cy);border-radius:999px;padding:.35em .9em;cursor:pointer}
