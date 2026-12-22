@@ -9,7 +9,7 @@
 <div class="modal" id="m"><div class="mc" id="mc"></div></div></div>
 <script src="common.js"></script><script src="sound.js"></script>
 <script>
-const g=document.getElementById('c').getContext('2d'),spr=new Image();spr.src='assets/lyka-sheet.png';let t=0;
+const g=document.getElementById('c').getContext('2d'),spr=new Image();spr.src='lyka-sheet.png';let t=0;
 const IC=['pin','dance','book','ball','cap','code','chip','brush'];sessionStorage.removeItem('ld');
 (function f(){t++;g.setTransform(2,0,0,2,0,0);CityBG.draw(g,t*.6,0,t,450,1);g.fillStyle='#3a2516';g.fillRect(0,450,960,90);g.fillStyle='#5fb04a';g.fillRect(0,450,960,8);
  g.shadowColor='#4f9a3b';g.shadowBlur=24;g.drawImage(spr,0,0,205,375,700,236+Math.sin(t/25)*4,114,208);g.shadowBlur=0;
